@@ -1,0 +1,9 @@
+PySide6
+pandas
+numpy
+scipy
+statsmodels
+matplotlib
+seaborn
+openpyxl
+reportlab
